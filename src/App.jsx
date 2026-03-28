@@ -585,7 +585,7 @@ function CTASection() {
           </a>
         </div>
         <div style={{ fontFamily:MONO, fontSize:10, color:GHOST, marginTop:52, letterSpacing:2 }}>
-          DESIGNED & BUILT BY AI · AMAN SHARMA © 2025
+          DESIGNED & BUILT BY AI · AMAN SHARMA © 2019
         </div>
       </div>
     </section>
