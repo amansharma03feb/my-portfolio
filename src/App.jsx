@@ -356,16 +356,16 @@ function PipelineSection() {
         {/* Detail drawer */}
         <div style={{ background:detail?CARD:DIM, border:`1px solid ${detail?dc+"60":BD}`, borderLeft:`4px solid ${detail?dc:BD}`, borderRadius:10, padding:"20px 22px", minHeight:84, transition:"background .3s,border-color .3s" }}>
           {detail ? (
-            <div style={{ display:"grid", gridTemplateColumns:"minmax(0,1fr) auto", gap:18, alignItems:"start" }}>
-              <div>
-                <div style={{ fontFamily:MONO, fontSize:10, color:dc, letterSpacing:2, marginBottom:8, fontWeight:700 }}>{detail.tag}</div>
-                <div style={{ fontFamily:DISP, fontSize:18, fontWeight:700, color:TXT, marginBottom:10 }}>{detail.title}</div>
-                <div style={{ fontFamily:DISP, fontSize:14, color:BODY, lineHeight:1.8 }}>{detail.body}</div>
+            <div>
+              <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", flexWrap:"wrap", gap:10, marginBottom:8 }}>
+                <div style={{ fontFamily:MONO, fontSize:10, color:dc, letterSpacing:2, fontWeight:700 }}>{detail.tag}</div>
+                <div style={{ background:`${dc}15`, border:`1px solid ${dc}50`, borderRadius:6, padding:"5px 12px", display:"inline-flex", alignItems:"center", gap:8 }}>
+                  <span style={{ fontFamily:MONO, fontSize:9, color:SUB, letterSpacing:1.5, fontWeight:600 }}>KEY METRIC</span>
+                  <span style={{ fontFamily:DISP, fontSize:13, fontWeight:700, color:dc }}>{detail.metric}</span>
+                </div>
               </div>
-              <div style={{ background:`${dc}15`, border:`1px solid ${dc}50`, borderRadius:8, padding:"16px 18px", minWidth:140, textAlign:"center", flexShrink:0 }}>
-                <div style={{ fontFamily:MONO, fontSize:9, color:SUB, letterSpacing:1.5, marginBottom:10, fontWeight:600 }}>KEY METRIC</div>
-                <div style={{ fontFamily:DISP, fontSize:14, fontWeight:700, color:dc, lineHeight:1.4 }}>{detail.metric}</div>
-              </div>
+              <div style={{ fontFamily:DISP, fontSize:17, fontWeight:700, color:TXT, marginBottom:10 }}>{detail.title}</div>
+              <div style={{ fontFamily:DISP, fontSize:14, color:BODY, lineHeight:1.8 }}>{detail.body}</div>
             </div>
           ) : (
             <div style={{ fontFamily:DISP, fontSize:13, color:SUB, textAlign:"center", paddingTop:14 }}>
@@ -468,7 +468,7 @@ function KPISection() {
     { l:"MDM MATCH RATE",   v:94.7, suf:"%",   dec:1, c:AM },
     { l:"PROCESSING SPEED", v:50,   suf:"% ↓", dec:0, c:GN },
     { l:"DPIs RESOLVED",    v:79,   suf:"",    dec:0, c:PU },
-    { l:"REPORTING Time SPEED", v:75, suf:"% ↑", dec: 0, c:BL},
+    { l:"REPORTING SPEED",  v:75,   suf:"% ↓", dec:0, c:BL },
     { l:"SPRINT ON-TIME",   v:98,   suf:"%",   dec:0, c:CY },
   ];
   return (
