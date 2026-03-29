@@ -468,7 +468,7 @@ function KPISection() {
     { l:"MDM MATCH RATE",   v:94.7, suf:"%",   dec:1, c:AM },
     { l:"PROCESSING SPEED", v:50,   suf:"% ↓", dec:0, c:GN },
     { l:"DPIs RESOLVED",    v:79,   suf:"",    dec:0, c:PU },
-    { l:"REPORTING SPEED",  v:75,   suf:"% ↓", dec:0, c:BL },
+    { l:"REPORTING SPEED",  v:75,   suf:"% ↑", dec:0, c:BL },
     { l:"SPRINT ON-TIME",   v:98,   suf:"%",   dec:0, c:CY },
   ];
   return (
